@@ -1,0 +1,21 @@
+/* Add you custom css here */
+.directorist-search-sub-category,
+.directorist-form-categories-field-main
+{
+    display: none;
+}
+
+.directorist-form-sub-categories-field
+{
+    visibility: hidden;
+    height: 0;
+}
+
+.directorist-search-sub-location-state,
+.directorist-search-sub-location-city,
+.directorist-search-sub-location
+{
+    display: none;
+    /* visibility: hidden;
+    height: 0; */
+}
